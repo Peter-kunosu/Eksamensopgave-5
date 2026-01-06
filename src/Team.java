@@ -31,7 +31,7 @@ public class Team {
         return null;
     }
 
-    // 1️⃣ Print overview
+
     public void printTeamOverview() {
         System.out.println("Team: " + name);
         System.out.println("------------------");
@@ -46,7 +46,6 @@ public class Team {
         }
     }
 
-    // Finder den bedste dev ved skill niveau.
     public Developer findBestDeveloperForSkill(String skillName) {
         Developer bestDeveloper = null;
         int highestLevel = 0;
