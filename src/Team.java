@@ -63,15 +63,4 @@ public class Team {
         }
         return bestDeveloper;
     }
-
-    /*public ArrayList<Developer> findDevelopersMeetingRequirements(Map<String, Integer> requirements) {
-        ArrayList<Developer> result = new ArrayList<>();
-
-        for (Developer developer : developers) {
-            boolean meetsAll = true;
-
-            for (Map.Entry<String, Integer> req : requirements.entrySet()) {
-
-        }
-    } */
 }
